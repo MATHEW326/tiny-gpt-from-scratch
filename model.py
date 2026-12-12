@@ -102,8 +102,13 @@ def make_2d_zeros(rows, cols):
     # TODO: allocate a (rows, cols) array of zeros and return it
     return np.zeros((rows,cols))
 
-# Step 12 - make_2d_random (not yet solved)
-# TODO: implement
+# Step 12 - make_2d_random
+import numpy as np
+
+def make_2d_random(rows, cols, seed):
+    """Return a (rows, cols) array of uniform floats in [0, 1) seeded by seed."""
+    rng = np.random.default_rng(seed)
+    return rng.uniform(low=0.0, high=1.0, size=(rows, cols))
 
 # Step 13 - index_element (not yet solved)
 # TODO: implement
