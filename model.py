@@ -17,8 +17,17 @@ def build_vocab(text):
         cleaned_str.append(text[i])
     return sorted(set(list(cleaned_str)))
 
-# Step 2 - build_stoi (not yet solved)
-# TODO: implement
+# Step 2 - build_stoi
+def build_stoi(vocab):
+    """Return a dict mapping each character in vocab to its index."""
+    # TODO: map each character in vocab to its integer position
+    token_encoding={}
+    count=0
+    for letter in vocab:
+        
+        token_encoding[letter]=count
+        count+=1
+    return token_encoding
 
 # Step 3 - build_itos (not yet solved)
 # TODO: implement
