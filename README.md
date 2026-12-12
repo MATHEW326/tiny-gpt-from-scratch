@@ -177,6 +177,4 @@ python scaffold.py
 - [ ] **165.** generation_loop_for_n_steps
 - [ ] **166.** decode_final_sequence
 
----
 
-Built on Deep-ML.
