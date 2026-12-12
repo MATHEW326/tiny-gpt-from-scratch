@@ -1,7 +1,6 @@
 """
 Tiny GPT From Scratch
 
-Assembled from your step-by-step solutions.
 """
 
 import numpy as np
