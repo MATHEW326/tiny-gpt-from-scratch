@@ -29,8 +29,16 @@ def build_stoi(vocab):
         count+=1
     return token_encoding
 
-# Step 3 - build_itos (not yet solved)
-# TODO: implement
+# Step 3 - build_itos
+def build_itos(vocab):
+    """Return a dict mapping each index 0..len(vocab)-1 to its character."""
+    # TODO: build an int-to-string lookup from the vocab list
+    token_decode={}
+    count=0
+    for i in range(len(vocab)):
+        token_decode[count]=vocab[i]
+        count+=1
+    return token_decode
 
 # Step 4 - encode_char (not yet solved)
 # TODO: implement
