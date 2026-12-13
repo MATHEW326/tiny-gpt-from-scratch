@@ -286,8 +286,14 @@ def stable_softmax_2d_rowwise(logits):
     row_sums = sum_keepdims(exps, axis=1)
     return exps / row_sums
 
-# Step 34 - read_text_file (not yet solved)
-# TODO: implement
+# Step 34 - read_text_file
+def read_text_file(text: str) -> str:
+    """Validate and return a raw text corpus string."""
+    if not isinstance(text, str):
+        raise TypeError(f"Expected text to be a str, got {type(text).__name__}.")
+    if not text:
+        raise ValueError("Input text cannot be empty.")
+    return text
 
 # Step 35 - encode_corpus_to_int_array (not yet solved)
 # TODO: implement
