@@ -295,11 +295,19 @@ def read_text_file(text: str) -> str:
         raise ValueError("Input text cannot be empty.")
     return text
 
-# Step 35 - encode_corpus_to_int_array (not yet solved)
-# TODO: implement
+# Step 35 - encode_corpus_to_int_array
+def encode_corpus_to_int_array(text, stoi):
+    """Convert the corpus string into a 1D NumPy int64 array of token ids."""
+    # TODO: map every character in text through stoi and return as a 1D int64 arra
+    token_ids=encode_string(text,stoi)
+    return np.array(token_ids,dtype=np.int64)
 
-# Step 36 - pick_split_point (not yet solved)
-# TODO: implement
+# Step 36 - pick_split_point
+import math as m
+def pick_split_point(n, train_frac):
+    """Return integer split index so data[:idx] is train and data[idx:] is val."""
+    # TODO: compute the integer split index from n and train_frac
+    return m.floor(n*train_frac)
 
 # Step 37 - slice_train_and_val (not yet solved)
 # TODO: implement
